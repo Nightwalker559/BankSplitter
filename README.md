@@ -42,7 +42,7 @@ Options: open with the Guild / Warband / Character Bank, selection follows the o
 - Items are matched by item ID, plus item level for weapons and armor. Crafting ranks have their own IDs, so only the exact item in the slot is touched.
 - **All tabs** only exists with a bank replacement addon (Baganator, Bagnon, Combuctor, BetterBags, ArkInventory, AdiBags). Baganator is read directly; with the others, pick the tab in BankSplitter yourself.
 - The Guild Bank only keeps its visible tab up to date, so with **All** selected BankSplitter asks the server for every tab first.
-- **Upgrading from GuildBankSplitter:** delete `Interface\AddOns\GuildBankSplitter`. To keep your list and options, close the game and copy `WTF\Account\<account>\SavedVariables\GuildBankSplitter.lua` to `BankSplitter.lua` in the same folder.
+- **Upgrading from GuildBankSplitter:** delete `Interface\AddOns\GuildBankSplitter`. To keep your list and options, close the game and copy `WTF\Account\accountname\SavedVariables\GuildBankSplitter.lua` to `BankSplitter.lua` in the same folder.
 
 ---
 
